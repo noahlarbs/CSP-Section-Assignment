@@ -1,13 +1,19 @@
 ## CS 76 PA4 — Extra Credit: CS1 Section Assignment (CSV + Live)
 
-This folder contains the extra‑credit portion only. The standard CSP package (map coloring + circuit board) is shipped separately.
+This folder contains the extra‑credit portion only and files from the std assignment necessary to be packaged with it. The standard CSP package (map coloring + circuit board) is separate.
 
-### What’s here
+### Includes
 - Fixed sections (CSV) solver: `app_fixed.py`
-  - Upload sections.csv, students.csv, optional pairs.csv; optionally minimize the number of sections used.
+  - Upload sections.csv, students.csv, optional pairs.csv; optionally can minimize the number of sections used.
 - Live availability solver: `app_live.py`
-  - Leaders and students submit availability as day/time blocks; verify emails (demo code flow); solve with backtracking or Min‑Conflicts.
-  - SQLite persistence (`live.db`) and a small JSON API.
+  - Concept for how a live hosted app could work to allow studnets ot input their avalibility. 
+  - Leaders and students submit availability as day/time blocks; verify emails (demo flow); solve with backtracking or Min‑Conflicts.
+  - SQLite persistence for student and secn leader info (`live.db`) and small JSON API.
+  - NOTES:
+     - A large part of the HTML for both the fixed and live app are Cursor Agent generated, and much of the API work and persistence handling was isntructed by Gen AI.
+     -  this is still lacking in terms of error handling, rate limiting, and security, but it is a working proof of concept
+     -  it does not actually verify email addresses, but it does verify codes sent to them
+     -  it also needs to be hosted on a server, and it needs to be able to handle multiple requests, users, and sessions, etc.
 
 ### Quickstart
 1) Install deps:
@@ -35,7 +41,7 @@ python app_live.py
 
 ### Live mode (app_live.py)
 - Availability input
-  - Pick role (Leader / Student), enter Dartmouth email, request a 6‑digit code, verify, then add time‑blocks (e.g., “Mon 10:00–11:30”). Blocks expand to 30‑minute slots.
+  - Pick role (Leader / Student), enter Dartmouth email (required), request a 6‑digit code, verify, then add time‑blocks (e.g., “Mon 10:00–11:30”). Blocks expand to 30‑minute slots. *Currently, email verification is just a pop-up for the demo, IDK how to do SAML or email sending stuff*
   - Save availability; verified users are used by the solver.
 - Solving
   - Optionally enable Min‑Conflicts; otherwise, use backtracking + MRV/Degree/LCV and AC‑3.
