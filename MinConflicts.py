@@ -1,5 +1,5 @@
 #Noah Larbalestier
-#CS 76 25S
+#CS 76 25F
 #PA4 - Professor Soroush Vosoughi
 
 #This file contains the MinConflictsSolver class module, which is a solver for the constraint satisfaction problem.

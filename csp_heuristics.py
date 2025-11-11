@@ -1,5 +1,5 @@
 #Noah Larbalestier
-#CS 76 25S
+#CS 76 25F
 #PA4 - Professor Soroush Vosoughi
 
 #This file implements the csp_heuristics module, which is used to select the next unassigned variable, order the domain values, and get the neighbors of a variable.

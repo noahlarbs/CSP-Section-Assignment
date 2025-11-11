@@ -1,5 +1,5 @@
 #Noah Larbalestier
-#CS 76 25S
+#CS 76 25F
 #PA4 - Professor Soroush Vosoughi
 
 #This file contains the SectionAssignmentCSP class module, which is the CSP class for the section assignment problem. it converts the section assignment problem to a CSP and 

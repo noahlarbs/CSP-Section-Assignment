@@ -1,5 +1,5 @@
 #Noah Larbalestier
-#CS 76 25S
+#CS 76 25F
 #PA4 - Professor Soroush Vosoughi
 
 #This file contains the SectionAssignmentOptimizer module, which is used to find the minimum number of sections to assign students to.

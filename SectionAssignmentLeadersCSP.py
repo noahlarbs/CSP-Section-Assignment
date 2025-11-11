@@ -1,5 +1,5 @@
 #Noah Larbalestier
-#CS 76 25S
+#CS 76 25F
 #PA4 - Professor Soroush Vosoughi
 
 #This file contains a CSP model where leaders (TAs) are variables choosing times,
